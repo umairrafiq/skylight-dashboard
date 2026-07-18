@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Bank alert to webhook",
+    "description": "POST bank notifications that contain the word 'debited'.",
+    "app_package": "com.example.bank",
+    "app_name": "My Bank",
+    "keyword": "debited",
+    "ignore_case": true,
+    "regex": false,
+    "exact_match": false,
+    "webhook_url": "https://example.com/hooks/bank",
+    "method": "POST",
+    "headers": { "X-Source": "macrodroid" }
+  },
+  {
+    "name": "WhatsApp from boss to Slack",
+    "description": "Forward WhatsApp notifications whose title contains 'Boss'.",
+    "app_package": "com.whatsapp",
+    "app_name": "WhatsApp",
+    "keyword": "Boss",
+    "match_title": true,
+    "match_message": false,
+    "webhook_url": "https://hooks.slack.com/services/XXX/YYY/ZZZ",
+    "method": "POST",
+    "json_template": "{ \"text\": \"WhatsApp from {not_title}: {notification}\" }"
+  },
+  {
+    "name": "Any OTP code to webhook",
+    "description": "Any app, match a 4-8 digit code via regex, forward it.",
+    "app_package": "any",
+    "keyword": "\\b\\d{4,8}\\b",
+    "regex": true,
+    "webhook_url": "https://example.com/hooks/otp",
+    "method": "POST"
+  }
+]

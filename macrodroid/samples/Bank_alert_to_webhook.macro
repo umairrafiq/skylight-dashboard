@@ -1,0 +1,105 @@
+{
+ "globalVariables": [],
+ "macro": {
+  "disabledTimestamp": 0,
+  "exportedActionBlocks": [],
+  "forceEvenIfNotEnabledTimestamp": 0,
+  "isActionBlock": false,
+  "isExtra": false,
+  "isFavourite": false,
+  "lastEditedTimestamp": 0,
+  "localVariables": [],
+  "localVarsAlphabetical": false,
+  "m_GUID": -7169676182496904803,
+  "m_actionList": [
+   {
+    "requestConfig": {
+     "allowAnyCertificate": true,
+     "basicAuthEnabled": false,
+     "basicAuthPassword": "",
+     "basicAuthUsername": "",
+     "blockNextAction": true,
+     "clientCertEnabled": false,
+     "clientCertKeyStoreDisplayName": "",
+     "clientCertKeyStoreUri": "",
+     "clientCertPassword": "",
+     "contentBodyDynamicFileName": "",
+     "contentBodyFileDisplayName": "",
+     "contentBodyFileUri": "",
+     "contentBodyFolderDisplayName": "",
+     "contentBodyFolderUri": "",
+     "contentBodySource": 0,
+     "contentBodyText": "{\n  \"rule\": \"Bank alert to webhook\",\n  \"app\": \"{not_app_name}\",\n  \"package\": \"{not_app_package}\",\n  \"title\": \"{not_title}\",\n  \"text\": \"{notification}\"\n}",
+     "contentType": "application/json",
+     "followRedirects": false,
+     "headerParams": [
+      {
+       "paramName": "X-Source",
+       "paramValue": "macrodroid"
+      }
+     ],
+     "localFileUri": "",
+     "prettifyJson": false,
+     "queryParams": [],
+     "requestTimeOutSeconds": 30,
+     "requestType": 1,
+     "responseVariableName": "responseBody",
+     "saveResponseFileName": "",
+     "saveResponseFolderPathDisplayName": "",
+     "saveResponseFolderPathUri": "",
+     "saveResponseType": 1,
+     "saveReturnCodeToVariable": false,
+     "saveReturnHeadersToVariable": false,
+     "urlToOpen": "https://example.com/hooks/bank",
+     "useLocalFileUri": false,
+     "useStaticContentBodyFile": false
+    },
+    "disableLogging": false,
+    "m_SIGUID": -4149976519821344517,
+    "m_classType": "HttpRequestAction",
+    "m_constraintList": [],
+    "m_isDisabled": false,
+    "m_isOrCondition": false
+   }
+  ],
+  "m_category": "Notification Webhooks",
+  "m_constraintList": [],
+  "m_description": "POST bank notifications that contain the word 'debited'.",
+  "m_descriptionOpen": false,
+  "m_enabled": true,
+  "m_excludeLog": false,
+  "m_headingColor": 0,
+  "m_isOrCondition": false,
+  "m_name": "Bank alert to webhook",
+  "m_triggerList": [
+   {
+    "enableRegex": false,
+    "ignoreCase": true,
+    "m_applicationNameList": [
+     "My Bank"
+    ],
+    "m_exactMatch": false,
+    "m_excludeApps": false,
+    "m_excludes": false,
+    "m_ignoreOngoing": true,
+    "m_option": 0,
+    "m_packageNameList": [
+     "com.example.bank"
+    ],
+    "m_soundOption": 0,
+    "m_supressMultiples": true,
+    "m_textContent": "debited",
+    "matchOptionMessage": 0,
+    "matchOptionTitle": 0,
+    "separateTitleAndMessage": false,
+    "disableLogging": false,
+    "m_SIGUID": 836864915349561680,
+    "m_classType": "NotificationTrigger",
+    "m_constraintList": [],
+    "m_isDisabled": false,
+    "m_isOrCondition": false
+   }
+  ]
+ },
+ "macroExportVersion": 1
+}

@@ -1,0 +1,100 @@
+{
+ "globalVariables": [],
+ "macro": {
+  "disabledTimestamp": 0,
+  "exportedActionBlocks": [],
+  "forceEvenIfNotEnabledTimestamp": 0,
+  "isActionBlock": false,
+  "isExtra": false,
+  "isFavourite": false,
+  "lastEditedTimestamp": 0,
+  "localVariables": [],
+  "localVarsAlphabetical": false,
+  "m_GUID": 8261657684473197624,
+  "m_actionList": [
+   {
+    "requestConfig": {
+     "allowAnyCertificate": true,
+     "basicAuthEnabled": false,
+     "basicAuthPassword": "",
+     "basicAuthUsername": "",
+     "blockNextAction": true,
+     "clientCertEnabled": false,
+     "clientCertKeyStoreDisplayName": "",
+     "clientCertKeyStoreUri": "",
+     "clientCertPassword": "",
+     "contentBodyDynamicFileName": "",
+     "contentBodyFileDisplayName": "",
+     "contentBodyFileUri": "",
+     "contentBodyFolderDisplayName": "",
+     "contentBodyFolderUri": "",
+     "contentBodySource": 0,
+     "contentBodyText": "{\n  \"rule\": \"Notification to Webhook\",\n  \"app\": \"{not_app_name}\",\n  \"package\": \"{not_app_package}\",\n  \"title\": \"{not_title}\",\n  \"text\": \"{notification}\"\n}",
+     "contentType": "application/json",
+     "followRedirects": false,
+     "headerParams": [],
+     "localFileUri": "",
+     "prettifyJson": false,
+     "queryParams": [],
+     "requestTimeOutSeconds": 30,
+     "requestType": 1,
+     "responseVariableName": "responseBody",
+     "saveResponseFileName": "",
+     "saveResponseFolderPathDisplayName": "",
+     "saveResponseFolderPathUri": "",
+     "saveResponseType": 1,
+     "saveReturnCodeToVariable": false,
+     "saveReturnHeadersToVariable": false,
+     "urlToOpen": "https://webhook.site/your-unique-id",
+     "useLocalFileUri": false,
+     "useStaticContentBodyFile": false
+    },
+    "disableLogging": false,
+    "m_SIGUID": 2784249659845191438,
+    "m_classType": "HttpRequestAction",
+    "m_constraintList": [],
+    "m_isDisabled": false,
+    "m_isOrCondition": false
+   }
+  ],
+  "m_category": "Notification Webhooks",
+  "m_constraintList": [],
+  "m_description": "Fires when a notification matches the chosen app + keyword, then POSTs a JSON payload to your webhook. Edit the app filter, keyword and URL after importing.",
+  "m_descriptionOpen": false,
+  "m_enabled": true,
+  "m_excludeLog": false,
+  "m_headingColor": 0,
+  "m_isOrCondition": false,
+  "m_name": "Notification to Webhook",
+  "m_triggerList": [
+   {
+    "enableRegex": false,
+    "ignoreCase": true,
+    "m_applicationNameList": [
+     "Any Application"
+    ],
+    "m_exactMatch": false,
+    "m_excludeApps": false,
+    "m_excludes": false,
+    "m_ignoreOngoing": true,
+    "m_option": 0,
+    "m_packageNameList": [
+     "Any Application"
+    ],
+    "m_soundOption": 0,
+    "m_supressMultiples": true,
+    "m_textContent": "",
+    "matchOptionMessage": 0,
+    "matchOptionTitle": 0,
+    "separateTitleAndMessage": false,
+    "disableLogging": false,
+    "m_SIGUID": -8531699129511414324,
+    "m_classType": "NotificationTrigger",
+    "m_constraintList": [],
+    "m_isDisabled": false,
+    "m_isOrCondition": false
+   }
+  ]
+ },
+ "macroExportVersion": 1
+}

@@ -1,0 +1,100 @@
+{
+ "globalVariables": [],
+ "macro": {
+  "disabledTimestamp": 0,
+  "exportedActionBlocks": [],
+  "forceEvenIfNotEnabledTimestamp": 0,
+  "isActionBlock": false,
+  "isExtra": false,
+  "isFavourite": false,
+  "lastEditedTimestamp": 0,
+  "localVariables": [],
+  "localVarsAlphabetical": false,
+  "m_GUID": -1440288104464612247,
+  "m_actionList": [
+   {
+    "requestConfig": {
+     "allowAnyCertificate": true,
+     "basicAuthEnabled": false,
+     "basicAuthPassword": "",
+     "basicAuthUsername": "",
+     "blockNextAction": true,
+     "clientCertEnabled": false,
+     "clientCertKeyStoreDisplayName": "",
+     "clientCertKeyStoreUri": "",
+     "clientCertPassword": "",
+     "contentBodyDynamicFileName": "",
+     "contentBodyFileDisplayName": "",
+     "contentBodyFileUri": "",
+     "contentBodyFolderDisplayName": "",
+     "contentBodyFolderUri": "",
+     "contentBodySource": 0,
+     "contentBodyText": "{ \"text\": \"WhatsApp from {not_title}: {notification}\" }",
+     "contentType": "application/json",
+     "followRedirects": false,
+     "headerParams": [],
+     "localFileUri": "",
+     "prettifyJson": false,
+     "queryParams": [],
+     "requestTimeOutSeconds": 30,
+     "requestType": 1,
+     "responseVariableName": "responseBody",
+     "saveResponseFileName": "",
+     "saveResponseFolderPathDisplayName": "",
+     "saveResponseFolderPathUri": "",
+     "saveResponseType": 1,
+     "saveReturnCodeToVariable": false,
+     "saveReturnHeadersToVariable": false,
+     "urlToOpen": "https://hooks.slack.com/services/XXX/YYY/ZZZ",
+     "useLocalFileUri": false,
+     "useStaticContentBodyFile": false
+    },
+    "disableLogging": false,
+    "m_SIGUID": -7494999844455396754,
+    "m_classType": "HttpRequestAction",
+    "m_constraintList": [],
+    "m_isDisabled": false,
+    "m_isOrCondition": false
+   }
+  ],
+  "m_category": "Notification Webhooks",
+  "m_constraintList": [],
+  "m_description": "Forward WhatsApp notifications whose title contains 'Boss'.",
+  "m_descriptionOpen": false,
+  "m_enabled": true,
+  "m_excludeLog": false,
+  "m_headingColor": 0,
+  "m_isOrCondition": false,
+  "m_name": "WhatsApp from boss to Slack",
+  "m_triggerList": [
+   {
+    "enableRegex": false,
+    "ignoreCase": true,
+    "m_applicationNameList": [
+     "WhatsApp"
+    ],
+    "m_exactMatch": false,
+    "m_excludeApps": false,
+    "m_excludes": false,
+    "m_ignoreOngoing": true,
+    "m_option": 0,
+    "m_packageNameList": [
+     "com.whatsapp"
+    ],
+    "m_soundOption": 0,
+    "m_supressMultiples": true,
+    "m_textContent": "Boss",
+    "matchOptionMessage": 2,
+    "matchOptionTitle": 0,
+    "separateTitleAndMessage": false,
+    "disableLogging": false,
+    "m_SIGUID": 1129772000362565555,
+    "m_classType": "NotificationTrigger",
+    "m_constraintList": [],
+    "m_isDisabled": false,
+    "m_isOrCondition": false
+   }
+  ]
+ },
+ "macroExportVersion": 1
+}
